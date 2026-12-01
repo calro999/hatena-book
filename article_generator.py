@@ -353,13 +353,13 @@ class ArticleGenerator:
         if not token:
             return None
         
-        url = "https://models.inference.ai.azure.com/chat/completions"
+        url = "https://models.github.ai/inference/chat/completions"
         headers = {
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json"
         }
         payload = {
-            "model": "gpt-4o-mini",
+            "model": "openai/gpt-4o-mini",
             "messages": [
                 {"role": "system", "content": "あなたは電子書籍紹介サイト「電子書籍チェッカー」のプロ書評ライターです。客観的な視点から、作品の見どころや魅力を整理し、読者が読みたくなるような書評・紹介記事を執筆してください。一人称や個人的な日記風のエピソードは一切排除し、丁寧な敬体（です・ます調）で執筆してください。指示されたルールを完全に守り、日本語で前置き・後書きなしでブログ本文のみを出力してください。"},
                 {"role": "user", "content": prompt}
