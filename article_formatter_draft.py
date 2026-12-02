@@ -9,6 +9,10 @@ class DraftArticleFormatter:
 
     # Gemini 1.5系は完全廃止のため絶対禁止。最新世代のみローテーション
     GEMINI_MODELS = [
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-4-carbon",
+        "gemini-4-argon",
         "gemini-2.5-flash",
         "gemini-2.0-flash",
         "gemini-2.5-flash-lite",
