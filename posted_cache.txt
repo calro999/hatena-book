@@ -1979,3 +1979,5 @@ yahoo_seventh-color_c422701bfc21a3c
 yahoo_books-ogaki_9784065453032
 4480000977148
 yahoo_books-ogaki_9784785971106
+4338914600300
+yahoo_books-ogaki_9784785977597
