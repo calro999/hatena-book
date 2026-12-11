@@ -2105,3 +2105,5 @@ yahoo_dss_mfbt-28
 yahoo_netoff_0012523648
 4444654660003
 yahoo_netoff_0000999559
+7277132268010
+yahoo_esdigital_11039336
