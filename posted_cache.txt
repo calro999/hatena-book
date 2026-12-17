@@ -2228,3 +2228,5 @@ yahoo_hkt-tsutayabooks_cmcm9784065289280j
 4335980600300
 yahoo_shimarisu-shop_3465-071230
 7225000985011
+yahoo_seventh-color_a40635f187eda4e
+4742870400000
