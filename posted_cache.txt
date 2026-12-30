@@ -2531,3 +2531,5 @@ yahoo_ryusei-do_book-rno-26123001
 yahoo_suruga-ya_503103639001
 4744730100000
 yahoo_mangazenkan_n6897448101
+4320000991400
+yahoo_hmv_17437353
