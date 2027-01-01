@@ -2577,3 +2577,5 @@ yahoo_hmv_10886037
 yahoo_dss_tcbd-4
 5458910000366
 yahoo_felista_vpcd-86350-p12
+6302850000426
+yahoo_books-ogaki_9784098627417
